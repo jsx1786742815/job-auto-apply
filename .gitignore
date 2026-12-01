@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+data/
+*.db
+apply_log*.txt
+font_*.woff2
+font_digits.png

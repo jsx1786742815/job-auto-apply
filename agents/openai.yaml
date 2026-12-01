@@ -1,0 +1,10 @@
+interface:
+  display_name: "自动找工作投递"
+  short_description: "通过本机 Chrome CDP 筛选、评分并自动投递 BOSS 直聘岗位（配置驱动，可换行业）"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.png"
+  brand_color: "#00A6A6"
+  default_prompt: "Use $job-auto-apply to validate the current job search config with a dry run before applying."
+
+policy:
+  allow_implicit_invocation: true

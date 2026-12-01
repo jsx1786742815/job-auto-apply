@@ -1,0 +1,6 @@
+{
+  "slug": "job-auto-apply",
+  "name": "job-auto-apply",
+  "version": "1.0.0",
+  "description": "通用版 BOSS直聘自动投递：改 config.json 即可切换行业/城市/薪资，无需改代码"
+}
