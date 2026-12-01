@@ -1,5 +1,7 @@
 # job-auto-apply
 
+**中文** | [English](README.en.md)
+
 BOSS 直聘自动投递工具（通用版）。通过 CDP 控制本机隔离的 Chrome，完成
 「关键词搜索 → 过滤 → 评分 → 投递默认招呼语」全流程。
 
